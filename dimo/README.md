@@ -1,22 +1,36 @@
-# Dimo
+# 迪莫
 
-A Codex-compatible desktop pet inspired by Dimo from Roco Kingdom World.
+基于《洛克王国世界》迪莫形象制作的 Codex 自定义桌宠。
 
-## Files
+## 文件
 
-- `pet.json` - Codex custom pet manifest.
-- `spritesheet.webp` - Animated pet spritesheet.
+- `pet.json`：Codex 自定义桌宠配置。
+- `spritesheet.webp`：桌宠动画图集。
 
-## Install
+## 安装
 
-Copy this folder to:
+将当前目录复制到 Codex 自定义桌宠目录：
 
 ```text
 C:\Users\Administrator\.codex\pets\dimo
 ```
 
-Then select `Dimo` as a custom pet in Codex.
+然后在 Codex 中选择自定义桌宠 `Dimo`。
 
-## Preview
+## 动作状态
 
-The pet includes idle, running, waving, jumping, failed, waiting, active running, and review states.
+当前图集包含以下状态：
+
+- 待机
+- 向右奔跑
+- 向左奔跑
+- 挥手
+- 跳跃
+- 失败
+- 等待
+- 工作中
+- 查看/审阅
+
+## 说明
+
+这是非官方的同人桌宠资源。《洛克王国世界》及迪莫形象归其权利方所有。

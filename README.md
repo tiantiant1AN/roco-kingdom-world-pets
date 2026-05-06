@@ -1,30 +1,30 @@
-# Roco Kingdom World Pets
+# 洛克王国世界 Codex 桌宠
 
-Codex-compatible desktop pet packages inspired by pets from Roco Kingdom World.
+这里收集基于《洛克王国世界》宠物形象制作的 Codex 桌宠包。
 
-## Pets
+## 已收录
 
-- [Dimo](dimo/) - A Codex desktop pet inspired by Dimo.
+- [迪莫](dimo/)：基于迪莫制作的 Codex 自定义桌宠。
 
-## Usage
+## 使用方式
 
-Copy a pet folder into your Codex pets directory:
+将对应宠物目录复制到 Codex 的自定义宠物目录中：
 
 ```powershell
 Copy-Item -Recurse -Force .\dimo "$env:USERPROFILE\.codex\pets\dimo"
 ```
 
-Then select the custom pet in Codex.
+然后在 Codex 中选择对应的自定义桌宠。
 
-## Package Format
+## 目录格式
 
-Each pet folder contains:
+每个宠物目录包含：
 
-- `pet.json`
-- `spritesheet.webp`
+- `pet.json`：Codex 自定义桌宠配置。
+- `spritesheet.webp`：桌宠动画图集。
 
-The spritesheet uses the Codex pet atlas layout: `1536x1872`, `192x208` cells, transparent background.
+图集使用 Codex 桌宠布局：`1536x1872`，单元格尺寸 `192x208`，透明背景。
 
-## Notice
+## 说明
 
-This is a fan-made desktop pet package. Roco Kingdom and Dimo belong to their respective rights holders.
+这是非官方的同人桌宠资源包。《洛克王国世界》及相关角色形象归其权利方所有。
