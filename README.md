@@ -6,6 +6,7 @@
 
 - [迪莫](dimo/)：基于迪莫制作的 Codex 自定义桌宠。
 - [帽兜娃娃](maodou-wawa/)：基于帽兜娃娃制作的 Codex 自定义桌宠。
+- [月牙雪熊](crescent-snow-bear/)：基于月牙雪熊制作的 Codex 自定义桌宠。
 
 ## 使用方式
 
